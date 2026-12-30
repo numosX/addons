@@ -17,7 +17,7 @@
 ### Chrome を使用している場合
 * https://github.com/numosX/addons/releases を開く
 * Source code (zip) をダウンロードし解凍する
-* source/firefox/ の中にあるフォルダ twitter-silencer を好きな場所に保存する。
+* source/firefox/ の中にあるフォルダ（twitter-silencerなど）を好きな場所に保存する。
     - このフォルダはインストール後も消さないようにしてください
 *  Chrome にて下記の操作を行ってください。
     - アドレスバーに chrome://extensions と入力
