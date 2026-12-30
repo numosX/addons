@@ -20,11 +20,11 @@
 * source/firefox/ の中にあるフォルダ twitter-silencer を好きな場所に保存する。
     - このフォルダはインストール後も消さないようにしてください
 *  Chrome にて下記の操作を行ってください。
-*  	<img width="523" height="131" alt="image" src="https://github.com/user-attachments/assets/e9c31467-1c71-4a0f-be51-55d0a9a5f37c" />
     - アドレスバーに chrome://extensions と入力
     - デベロッパーモードをONにする
     -  「パッケージ化されていない拡張機能を読み込む」を選択
     - 保存したフォルダ or その中身の manifest.json を選択
+<img width="523" height="131" alt="image" src="https://github.com/user-attachments/assets/e9c31467-1c71-4a0f-be51-55d0a9a5f37c" />
 
 ## 注意事項
 * As-is で配布します。自己責任でご使用ください。
