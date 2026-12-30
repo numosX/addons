@@ -1,0 +1,237 @@
+/* Memomos theme tokens, copied from web/src/themes. */
+html[data-twittone="light"] {
+  --tt-memos-background: oklch(0.9818 0.0054 95.0986);
+  --tt-memos-foreground: oklch(0.2438 0.0269 95.7226);
+  --tt-memos-card: oklch(1 0 0);
+  --tt-memos-card-foreground: oklch(0.1908 0.002 106.5859);
+  --tt-memos-popover: oklch(1 0 0);
+  --tt-memos-popover-foreground: oklch(0.2671 0.0196 98.939);
+  --tt-memos-primary: oklch(0.45 0.08 250);
+  --tt-memos-primary-foreground: oklch(0.9818 0.0054 95.0986);
+  --tt-memos-secondary: oklch(0.9245 0.0138 92.9892);
+  --tt-memos-secondary-foreground: oklch(0.4334 0.0177 98.6048);
+  --tt-memos-muted: oklch(0.9341 0.0153 90.239);
+  --tt-memos-muted-foreground: oklch(0.5559 0.0075 97.4233);
+  --tt-memos-accent: oklch(0.9245 0.0138 92.9892);
+  --tt-memos-accent-foreground: oklch(0.2671 0.0196 98.939);
+  --tt-memos-destructive: oklch(0.5 0.12 25);
+  --tt-memos-destructive-foreground: oklch(1 0 0);
+  --tt-memos-success: oklch(0.55 0.13 150);
+  --tt-memos-success-foreground: oklch(0.98 0.01 150);
+  --tt-memos-warning: oklch(0.62 0.12 70);
+  --tt-memos-warning-foreground: oklch(0.25 0.03 75);
+  --tt-memos-border: oklch(0.8847 0.0069 97.3627);
+  --tt-memos-input: oklch(0.7621 0.0156 98.3528);
+  --tt-memos-ring: oklch(0.45 0.08 250);
+  /* Overlay - neutral scrim base behind dialogs, sheets, and focus mode.
+     Alpha comes from the utility (bg-overlay/50, bg-overlay/20), so every
+     theme dims rather than tinting with --foreground. */
+  --tt-memos-overlay: oklch(0 0 0);
+  --tt-memos-sidebar: oklch(0.9663 0.008 98.8792);
+  --tt-memos-sidebar-foreground: oklch(0.359 0.0051 106.6524);
+  --tt-memos-sidebar-accent: oklch(0.9245 0.0138 92.9892);
+  --tt-memos-sidebar-accent-foreground: oklch(0.325 0 0);
+  --tt-memos-font-sans:
+    ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --tt-memos-font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --tt-memos-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --tt-memos-radius: 0.5rem;
+  --tt-memos-shadow-xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+  --tt-memos-shadow-sm: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+  --tt-memos-shadow: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+  --tt-memos-shadow-md: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 2px 4px -1px hsl(0 0% 0% / 0.1);
+  --tt-memos-shadow-lg: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 4px 6px -1px hsl(0 0% 0% / 0.1);
+  --tt-memos-shadow-xl: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 8px 10px -1px hsl(0 0% 0% / 0.1);
+  --tt-memos-shadow-2xl: 0 1px 3px 0px hsl(0 0% 0% / 0.25);
+  /* A surface floating over page content: a soft contact edge plus a wide, faint ambient fall. */
+  --tt-memos-shadow-float: 0 1px 2px hsl(0 0% 0% / 0.05), 0 8px 24px -6px hsl(0 0% 0% / 0.1), 0 24px 56px -16px hsl(0 0% 0% / 0.14);
+}
+html[data-twittone="dark"] {
+  /* Surfaces - soft graphite layers for comfortable long-form reading */
+  --tt-memos-background: oklch(0.24 0.008 255);
+  --tt-memos-foreground: oklch(0.9 0.006 255);
+
+  --tt-memos-card: oklch(0.275 0.009 255);
+  --tt-memos-card-foreground: oklch(0.9 0.006 255);
+
+  /* Popovers float above cards without becoming high-glare panels */
+  --tt-memos-popover: oklch(0.32 0.01 255);
+  --tt-memos-popover-foreground: oklch(0.92 0.006 255);
+
+  /* Primary - readable blue for selected items, links, and focused controls */
+  --tt-memos-primary: oklch(0.66 0.11 250);
+  --tt-memos-primary-foreground: oklch(0.24 0.008 255);
+
+  /* Secondary - elevated surface for secondary buttons */
+  --tt-memos-secondary: oklch(0.33 0.011 255);
+  --tt-memos-secondary-foreground: oklch(0.88 0.006 255);
+
+  /* Muted - inline backgrounds for code, skeletons, metadata, and panels */
+  --tt-memos-muted: oklch(0.35 0.011 255);
+  --tt-memos-muted-foreground: oklch(0.72 0.007 255);
+
+  /* Accent - hover states with a little more color than muted surfaces */
+  --tt-memos-accent: oklch(0.39 0.018 250);
+  --tt-memos-accent-foreground: oklch(0.94 0.006 255);
+
+  /* Destructive - visible on dark surfaces without overpowering the palette */
+  --tt-memos-destructive: oklch(0.64 0.18 24);
+  --tt-memos-destructive-foreground: oklch(0.98 0.004 255);
+
+  /* Feedback - success (green) and warning (amber), tuned brighter for dark surfaces */
+  --tt-memos-success: oklch(0.7 0.15 155);
+  --tt-memos-success-foreground: oklch(0.2 0.03 155);
+  --tt-memos-warning: oklch(0.78 0.14 75);
+  --tt-memos-warning-foreground: oklch(0.25 0.03 75);
+
+  /* Floating surfaces separate mostly by their lighter popover tone; the shadow adds depth below. */
+  --tt-memos-shadow-float: 0 1px 2px hsl(0 0% 0% / 0.3), 0 8px 24px -6px hsl(0 0% 0% / 0.4), 0 24px 56px -16px hsl(0 0% 0% / 0.5);
+
+  /* Borders - --border for layout dividers, --input for form field borders */
+  --tt-memos-border: oklch(0.38 0.01 255);
+  --tt-memos-input: oklch(0.42 0.011 255);
+  --tt-memos-ring: oklch(0.58 0.095 250);
+
+  /* Overlay - neutral scrim; alpha comes from the utility (bg-overlay/50) */
+  --tt-memos-overlay: oklch(0 0 0);
+
+  /* Sidebar - anchored but no longer near-black */
+  --tt-memos-sidebar: oklch(0.21 0.009 255);
+  --tt-memos-sidebar-foreground: oklch(0.76 0.007 255);
+  --tt-memos-sidebar-accent: oklch(0.31 0.015 250);
+  --tt-memos-sidebar-accent-foreground: oklch(0.9 0.006 255);
+}
+html[data-twittone="paper"] {
+  --tt-memos-background: oklch(0.95 0.015 75);
+  --tt-memos-foreground: oklch(0.25 0.02 65);
+  --tt-memos-card: oklch(0.98 0.008 80);
+  --tt-memos-card-foreground: oklch(0.22 0.015 68);
+  --tt-memos-popover: oklch(0.98 0.008 80);
+  --tt-memos-popover-foreground: oklch(0.25 0.02 65);
+  --tt-memos-primary: oklch(0.45 0.08 45);
+  --tt-memos-primary-foreground: oklch(0.98 0.008 80);
+  --tt-memos-secondary: oklch(0.92 0.025 70);
+  --tt-memos-secondary-foreground: oklch(0.35 0.03 60);
+  --tt-memos-muted: oklch(0.9 0.025 75);
+  --tt-memos-muted-foreground: oklch(0.5 0.02 68);
+  --tt-memos-accent: oklch(0.88 0.035 55);
+  --tt-memos-accent-foreground: oklch(0.25 0.02 65);
+  --tt-memos-destructive: oklch(0.48 0.15 25);
+  --tt-memos-destructive-foreground: oklch(0.98 0.008 80);
+  --tt-memos-success: oklch(0.55 0.13 150);
+  --tt-memos-success-foreground: oklch(0.98 0.01 150);
+  --tt-memos-warning: oklch(0.6 0.12 65);
+  --tt-memos-warning-foreground: oklch(0.25 0.03 70);
+  --tt-memos-border: oklch(0.85 0.025 72);
+  --tt-memos-input: oklch(0.8 0.03 75);
+  --tt-memos-ring: oklch(0.45 0.08 45);
+  /* Overlay - neutral scrim; alpha comes from the utility (bg-overlay/50) */
+  --tt-memos-overlay: oklch(0 0 0);
+  --tt-memos-sidebar: oklch(0.9647 0.0118 83.7892);
+  --tt-memos-sidebar-foreground: oklch(0.2941 0.0196 67.6524);
+  --tt-memos-sidebar-accent: oklch(0.9412 0.0196 78.9456);
+  --tt-memos-sidebar-accent-foreground: oklch(0.2647 0.0157 71.2341);
+  --tt-memos-shadow-xs: 0 1px 3px 0px hsl(34 12% 15% / 0.04);
+  --tt-memos-shadow-sm: 0 1px 3px 0px hsl(34 12% 15% / 0.08), 0 1px 2px -1px hsl(34 12% 15% / 0.08);
+  --tt-memos-shadow: 0 1px 3px 0px hsl(34 12% 15% / 0.08), 0 1px 2px -1px hsl(34 12% 15% / 0.08);
+  --tt-memos-shadow-md: 0 1px 3px 0px hsl(34 12% 15% / 0.08), 0 2px 4px -1px hsl(34 12% 15% / 0.08);
+  --tt-memos-shadow-lg: 0 1px 3px 0px hsl(34 12% 15% / 0.08), 0 4px 6px -1px hsl(34 12% 15% / 0.08);
+  --tt-memos-shadow-xl: 0 1px 3px 0px hsl(34 12% 15% / 0.08), 0 8px 10px -1px hsl(34 12% 15% / 0.08);
+  --tt-memos-shadow-2xl: 0 1px 3px 0px hsl(34 12% 15% / 0.18);
+  --tt-memos-shadow-float: 0 1px 2px hsl(34 12% 15% / 0.05), 0 8px 24px -6px hsl(34 12% 15% / 0.09), 0 24px 56px -16px hsl(34 12% 15% / 0.12);
+}
+html[data-twittone]{--tt-bg:var(--tt-memos-background);--tt-card:var(--tt-memos-card);--tt-border:var(--tt-memos-border);--tt-text:var(--tt-memos-foreground);--tt-muted:var(--tt-memos-muted-foreground);--tt-accent:var(--tt-memos-primary);--tt-hover:var(--tt-memos-accent);}
+html[data-twittone] #react-root,html[data-twittone] main,html[data-twittone] header[role="banner"]{background-color:var(--tt-bg)!important;color:var(--tt-text)}
+html[data-twittone] [data-testid="primaryColumn"],html[data-twittone] [data-testid="sidebarColumn"]{border-color:var(--tt-border)!important}
+html[data-twittone] article[data-testid="tweet"],html[data-twittone] [data-testid="Dropdown"],html[data-twittone] [data-testid="sheetDialog"],html[data-twittone] [data-testid="tweetTextarea_0"],html[data-twittone] .ts16-card{background-color:var(--tt-card)!important;color:var(--tt-text);border-color:var(--tt-border)!important}
+html[data-twittone] .ts16-panel{background-color:var(--tt-bg)!important;color:var(--tt-text)!important}
+html[data-twittone] [data-testid="tweetText"],html[data-twittone] [data-testid="User-Name"]{color:var(--tt-text)!important}
+html[data-twittone] [data-testid="tweetText"] a,html[data-twittone] a[href^="/hashtag/"],html[data-twittone] a[href^="/search?q=%23"]{color:var(--tt-accent)!important}
+html[data-twittone] [data-testid="tweetButton"],html[data-twittone] [data-testid="tweetButtonInline"],html[data-twittone] [data-testid="SideNav_NewTweet_Button"]{background-color:var(--tt-accent)!important;border-color:var(--tt-accent)!important;color:var(--tt-memos-primary-foreground)!important}
+html[data-twittone] [role="menuitem"]:hover,html[data-twittone] header[role="banner"] a:hover>div{background-color:var(--tt-hover)!important}
+html[data-twittone] [data-testid="cellInnerDiv"]{border-color:var(--tt-border)!important}
+
+html[data-twittone] body {background-color:var(--tt-bg)!important;color:var(--tt-text)!important}
+html[data-twittone] header[role="banner"] {background-color:var(--tt-memos-sidebar)!important}
+html[data-twittone] [data-testid="Dropdown"],html[data-twittone] [role="dialog"] {background-color:var(--tt-memos-popover)!important;color:var(--tt-memos-popover-foreground)!important}
+html[data-twittone] .ts16-card {--ts-card:var(--tt-card)!important;--ts-fg:var(--tt-text)!important;--ts-border:var(--tt-border)!important}
+html[data-twittone] .ts16-panel {--ts-bg:var(--tt-bg)!important;--ts-card:var(--tt-card)!important;--ts-fg:var(--tt-text)!important;--ts-border:var(--tt-border)!important}
+html[data-twittone] :is(main,header[role="banner"],#layers,.ts16-panel) :is([style*="color: rgb(15, 20, 25)"],[style*="color: rgb(231, 233, 234)"],[style*="color: rgb(247, 249, 249)"]) {color:var(--tt-text)!important}
+html[data-twittone] :is(main,header[role="banner"],#layers,.ts16-panel) :is([style*="color: rgb(83, 100, 113)"],[style*="color: rgb(113, 118, 123)"],[style*="color: rgb(139, 152, 165)"]) {color:var(--tt-muted)!important}
+html[data-twittone] [data-testid="tweetText"] {color:var(--tt-memos-card-foreground)!important}
+
+/* Compact Memomos navigation and native X surface overrides. */
+html[data-twittone] header[role="banner"] nav a {width:100%;color:var(--tt-memos-sidebar-foreground)!important;}
+html[data-twittone] header[role="banner"] nav a > div {width:100%;box-sizing:border-box;min-height:32px;padding:6px 10px!important;border-radius:6px!important;background-color:transparent!important;}
+html[data-twittone] header[role="banner"] nav a :is(span,svg,div) {color:var(--tt-memos-sidebar-foreground)!important;}
+html[data-twittone] header[role="banner"] nav a svg {width:18px!important;height:18px!important;fill:currentColor!important;}
+html[data-twittone] header[role="banner"] nav a span {font-size:14px!important;font-weight:400!important;}
+html[data-twittone] header[role="banner"] nav a:hover > div,html[data-twittone] header[role="banner"] nav a[aria-current="page"] > div {background-color:var(--tt-memos-sidebar-accent)!important;}
+html[data-twittone] header[role="banner"] nav a[aria-current="page"] :is(span,svg,div) {color:var(--tt-memos-sidebar-accent-foreground)!important;}
+html[data-twittone] header[role="banner"] h1 svg {color:var(--tt-memos-sidebar-foreground)!important;fill:currentColor!important;}
+html[data-twittone] :is([data-testid="tweetButton"],[data-testid="tweetButtonInline"],[data-testid="SideNav_NewTweet_Button"]) :is(span,div,svg) {color:var(--tt-memos-primary-foreground)!important;}
+html[data-twittone] [data-testid="SideNav_NewTweet_Button"] {border-radius:8px!important;}
+html[data-twittone] [data-testid="primaryColumn"],html[data-twittone] [data-testid="primaryColumn"] :is([style*="background-color: rgb(0, 0, 0)"],[style*="background-color: rgb(21, 32, 43)"],[style*="background-color: rgb(255, 255, 255)"]):not(article *,[data-testid="tweetPhoto"] *,[data-testid="videoPlayer"] *) {background-color:var(--tt-bg)!important;}
+html[data-twittone] [data-testid="primaryColumn"] :is(div:has(> [data-testid="tweetTextarea_0"]),[data-testid="tweetTextarea_0"], [data-testid="toolBar"], [data-testid="tweetTextarea_0RichTextInputContainer"]) {background-color:var(--tt-card)!important;color:var(--tt-text)!important;}
+html[data-twittone] [data-testid="primaryColumn"] :is([role="tablist"],[role="tab"],div:has(> [role="tablist"])) {background-color:var(--tt-bg)!important;color:var(--tt-text)!important;}
+html[data-twittone] [role="tab"] span {color:var(--tt-text)!important;}
+html[data-twittone] [role="tab"][aria-selected="true"] [style*="background-color"] {background-color:var(--tt-accent)!important;}
+html[data-twittone] [data-testid="toolBar"] svg {color:var(--tt-accent)!important;fill:currentColor!important;}
+html[data-twittone] [data-testid="tweetTextarea_0"] :is(span,div) {color:var(--tt-text)!important;}
+html[data-twittone] [data-testid="tweetTextarea_0"] [data-testid="placeholder"] {color:var(--tt-muted)!important;}
+
+/* Align all primary navigation rows, including the native More button. */
+html[data-twittone] header[role="banner"] nav[aria-label="Primary"] > :is(a,button) {width:100%;align-items:stretch!important;color:var(--tt-memos-sidebar-foreground)!important;}
+html[data-twittone] header[role="banner"] nav[aria-label="Primary"] > :is(a,button) > div {width:100%;box-sizing:border-box;justify-content:flex-start!important;align-items:center!important;min-height:32px;padding:6px 10px!important;border-radius:6px!important;background-color:transparent!important;}
+html[data-twittone] header[role="banner"] nav[aria-label="Primary"] > :is(a,button) > div > div:first-child {flex:0 0 18px!important;width:18px!important;}
+html[data-twittone] header[role="banner"] nav[aria-label="Primary"] > :is(a,button) > div > div:nth-child(2) {margin-inline:10px 0!important;font-size:14px!important;line-height:20px!important;}
+html[data-twittone] header[role="banner"] nav[aria-label="Primary"] > :is(a,button) :is(div,span,svg) {color:var(--tt-memos-sidebar-foreground)!important;}
+html[data-twittone] header[role="banner"] nav[aria-label="Primary"] > :is(a,button) span {font-size:14px!important;font-weight:400!important;}
+html[data-twittone] header[role="banner"] nav[aria-label="Primary"] > :is(a,button) svg {width:18px!important;height:18px!important;fill:currentColor!important;}
+html[data-twittone] header[role="banner"] nav[aria-label="Primary"] > :is(a,button):is(:hover,[aria-current="page"]) > div {background-color:var(--tt-memos-sidebar-accent)!important;}
+/* Native background utility observed in the diagnostic, not a media filter. */
+html[data-twittone] [data-testid="primaryColumn"] .r-kemksi:not(article *,[data-testid="tweetPhoto"] *,[data-testid="videoPlayer"] *) {background-color:var(--tt-bg)!important;}
+html[data-twittone] :is([data-testid="primaryColumn"],.ts16-panel) [data-testid^="UserAvatar-Container-"] :is(.r-kemksi,[style*="background-color: rgb(0, 0, 0)"]) {background-color:var(--tt-card)!important;}
+html[data-twittone] [data-testid="primaryColumn"] :is([data-testid="ScrollSnap-prevButtonWrapper"],[data-testid="ScrollSnap-nextButtonWrapper"]) button {background-color:var(--tt-memos-secondary)!important;color:var(--tt-text)!important;}
+html[data-twittone] [data-testid="primaryColumn"] :is([data-testid="ScrollSnap-prevButtonWrapper"],[data-testid="ScrollSnap-nextButtonWrapper"]) svg {color:var(--tt-text)!important;fill:currentColor!important;}
+
+/* Unified composer and sticky header surfaces. */
+html[data-twittone] {--tt-form-surface:var(--tt-card);}
+html[data-twittone="dark"] {--tt-form-surface:var(--tt-card);}
+html[data-twittone] [data-testid="primaryColumn"] :is(.r-1e5uvyk.r-5zmot,div:has(> [role="tablist"])):not(article *,[data-testid="videoPlayer"] *) {background-color:var(--tt-form-surface)!important;color:var(--tt-text)!important;}
+html[data-twittone] [data-testid="primaryColumn"] :is([role="tablist"],[role="tab"]) {background-color:var(--tt-form-surface)!important;}
+html[data-twittone] [data-testid="primaryColumn"] :is(.r-kemksi:has([data-testid="tweetTextarea_0"]),.r-kemksi:has([data-testid="toolBar"]),[data-testid="tweetTextarea_0"],[data-testid="tweetTextarea_0RichTextInputContainer"],.DraftEditor-editorContainer,[data-testid="toolBar"],[data-testid="toolBar"] [data-testid^="ScrollSnap-"]) {background-color:var(--tt-form-surface)!important;}
+html[data-twittone] [data-testid="toolBar"] :is(svg,svg path,svg g) {color:var(--tt-memos-sidebar-foreground)!important;fill:currentColor!important;}
+html[data-twittone] [data-testid="primaryColumn"] .r-1e5uvyk.r-5zmot :is(svg,svg path,svg g) {color:var(--tt-memos-sidebar-foreground)!important;fill:currentColor!important;}
+html[data-twittone] [data-testid="primaryColumn"] :is([data-testid="ScrollSnap-prevButtonWrapper"],[data-testid="ScrollSnap-nextButtonWrapper"]) :is(button,[role="button"]) {background-color:var(--tt-form-surface)!important;color:var(--tt-text)!important;}
+html[data-twittone] [data-testid="primaryColumn"] .r-1e5uvyk.r-5zmot :is([role="button"],button) {color:var(--tt-text)!important;}
+html[data-twittone] [data-testid="primaryColumn"] :is([data-testid="editProfileButton"],[data-testid="userActions"],[data-testid="UserName"]) :is(span,div) {color:var(--tt-text)!important;}
+html[data-twittone] [data-testid="primaryColumn"] [data-testid="editProfileButton"] {color:var(--tt-text)!important;border-color:var(--tt-border)!important;}
+html[data-twittone] [data-testid="primaryColumn"] [data-testid^="UserAvatar-Container-"] .r-kemksi {background-color:transparent!important;}
+
+/* Profile surface and sticky header use existing theme tokens. */
+html[data-twittone] [data-testid="primaryColumn"] .r-1e5uvyk.r-5zmot:not(article *,[data-testid="videoPlayer"] *) {background-color:var(--tt-card)!important;}
+html[data-twittone][data-tt-profile] [data-testid="primaryColumn"] {background-color:var(--tt-card)!important;}
+html[data-twittone][data-tt-profile] [data-testid="primaryColumn"] :is(.r-kemksi,[style*="background-color: rgb(0, 0, 0)"],[style*="background-color: rgb(255, 255, 255)"],[style*="background-color: rgb(21, 32, 43)"], [role="tablist"],[role="tab"],div:has(> [role="tablist"])):not(article *,[data-testid="tweetPhoto"] *,[data-testid="videoPlayer"] *,[data-testid^="UserAvatar-Container-"] *,button,[role="button"],.r-1e5uvyk.r-5zmot) {background-color:var(--tt-card)!important;}
+html[data-twittone][data-tt-profile] [data-testid="primaryColumn"] .r-1e5uvyk.r-5zmot:not(article *) {background-color:var(--tt-card)!important;}
+
+/* Use the actual navigation width rather than a viewport breakpoint. */
+html[data-twittone] header[role="banner"] nav[aria-label="Primary"] {container-type:inline-size;}
+@container (max-width: 100px) {
+ html[data-twittone] header[role="banner"] nav[aria-label="Primary"] > :is(a,button) {align-items:center!important;}
+ html[data-twittone] header[role="banner"] nav[aria-label="Primary"] > :is(a,button) > div {justify-content:center!important;padding-inline:0!important;gap:0!important;}
+ html[data-twittone] header[role="banner"] nav[aria-label="Primary"] > :is(a,button) > div > div:nth-child(2) {display:none!important;margin:0!important;}
+}
+html[data-twittone] header[role="banner"] [data-testid="SideNav_NewTweet_Button"] svg {color:var(--tt-memos-primary-foreground)!important;fill:currentColor!important;}
+html[data-twittone] [data-testid="primaryColumn"] :is(.r-1e5uvyk.r-5zmot,div:has(> [role="tablist"]),[role="tablist"],[role="tab"]):not(article *) {background-color:var(--tt-card)!important;}
+
+/* Color only the rounded search shell; keep inner input transparent. */
+html[data-twittone] [data-testid="SearchBox_Search_Input"] {background-color:transparent!important;color:var(--tt-text)!important;}
+html[data-twittone] :is(form[role="search"], [role="search"]) div:has(input[data-testid="SearchBox_Search_Input"]):is(.r-sdzlij,.r-1niwhzg) {background-color:var(--tt-card)!important;}
+html[data-twittone] :is(form[role="search"], [role="search"]) div:has(input[data-testid="SearchBox_Search_Input"]):is(.r-sdzlij,.r-1niwhzg) div:has(input[data-testid="SearchBox_Search_Input"]):not(.r-sdzlij,.r-1niwhzg) {background-color:transparent!important;}
+html[data-twittone] header[role="banner"] [data-testid="SideNav_NewTweet_Button"] :is(svg,svg g,svg path) {color:var(--tt-memos-primary-foreground)!important;fill:var(--tt-memos-primary-foreground)!important;}
+
+/* Search header surface; leave the rounded shell and input untouched. */
+html[data-twittone] [data-testid="primaryColumn"] div:has([data-testid="SearchBox_Search_Input"]):not(:has(article), form *, [role="search"] *, [data-testid="SearchBox_Search_Input"]):is(.r-kemksi,.r-1e5uvyk,.r-5zmot,[style*="background-color"],div:has(> form[role="search"]),div:has(> [role="search"])) {background-color:var(--tt-card)!important;}
+html[data-twittone] [data-testid="primaryColumn"] :is(form[role="search"],[role="search"]):has([data-testid="SearchBox_Search_Input"]) {background-color:var(--tt-card)!important;}

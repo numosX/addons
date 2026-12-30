@@ -1,0 +1,27 @@
+[data-testid="placementTracking"]:not(:has(video,[data-testid="videoPlayer"],[data-testid="videoComponent"])),[data-testid="sidebarColumn"]{display:none!important}
+.ts16-source{opacity:0!important;pointer-events:none!important}
+.ts16-panel{position:fixed;z-index:5;overflow:auto;overscroll-behavior:contain;background:var(--ts-bg);color:var(--ts-fg);padding:12px;box-sizing:border-box;overflow-anchor:none}
+.ts16-grid{display:flex;gap:12px;align-items:flex-start}
+.ts16-col{flex:1;min-width:0;display:flex;flex-direction:column;gap:12px}
+.ts16-card{background:var(--ts-card);border:1px solid var(--ts-border);border-radius:14px;padding:14px;overflow-wrap:anywhere;box-sizing:border-box;line-height:1.6}
+.ts16-more{display:block;margin:16px auto;padding:10px 20px;border:1px solid var(--ts-border);border-radius:10px;background:var(--ts-card);color:inherit;cursor:pointer}
+html.ts17-active header[role="banner"]{flex:0 0 260px!important;width:260px!important;max-width:260px!important;min-width:0!important;align-items:flex-end!important}
+html.ts17-active header[role="banner"]>div{max-width:260px!important;width:100%!important}
+html.ts17-active main{flex:1 1 0!important;min-width:0!important}
+.ts16-card{padding:0;overflow:hidden;line-height:normal;min-width:0}
+.ts16-card [data-testid="tweetText"] img {width:1.2em!important;height:1.2em!important;vertical-align:-.2em!important;object-fit:contain!important}
+@media(max-width:1100px){html.ts17-active header[role="banner"]{flex-basis:88px!important;width:88px!important;max-width:88px!important}html.ts17-active header[role="banner"]>div{max-width:88px!important}}
+
+/* Keep native X popups above the independent timeline. */
+html.ts17-active #layers {position:relative!important;z-index:2147483646!important}
+html.ts17-active .ts16-panel {z-index:5}
+
+/* Anchor native popup layer to the viewport, not the hidden timeline scroll. */
+html.ts17-active #layers {position:fixed!important;top:0!important;left:0!important;right:0!important;width:100%!important;height:0!important;pointer-events:none!important}
+html.ts17-active #layers [role="menu"] {position:fixed!important;top:var(--ts-menu-y,8px)!important;left:var(--ts-menu-x,8px)!important;right:auto!important;bottom:auto!important;max-height:calc(100vh - 16px)!important;max-width:calc(100vw - 16px)!important;overflow-y:auto!important;pointer-events:auto!important}
+
+/* Remove intermediate stacking contexts around the native popup layer. */
+html.ts17-active #react-root,
+html.ts17-active #react-root :has(> #layers),
+html.ts17-active #react-root :has(> * > #layers) {z-index:auto!important;isolation:auto!important}
+html.ts17-active #layers [role="menu"] {z-index:2!important}

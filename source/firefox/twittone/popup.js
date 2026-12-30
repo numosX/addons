@@ -1,0 +1,1 @@
+const select=document.getElementById('theme');browser.storage.local.get('theme').then(v=>{select.value=v.theme||'paper';});select.addEventListener('change',()=>browser.storage.local.set({theme:select.value}));

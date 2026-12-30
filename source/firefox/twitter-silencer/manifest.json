@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Twitter Silencer",
+  "version": "26.12.31",
+  "description": "Hide distracting placements and the right sidebar on X while preserving video players.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "twitter-silencer@numosx.com",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      },
+      "update_url": "https://addons.numosx.com/firefox.json"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://x.com/*"
+      ],
+      "css": [
+        "styles.css"
+      ]
+    }
+  ]
+}
