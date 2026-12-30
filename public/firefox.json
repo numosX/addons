@@ -1,13 +1,28 @@
 {
   "addons": {
     "twitter-silencer@numosx.com": {
-      "updates": []
+      "updates": [
+        {
+          "version": "26.12.31",
+          "update_link": "https://github.com/numosX/addons/releases/download/v26.12.31/twitter-silencer-v26.12.31.xpi"
+        }
+      ]
     },
     "twittile@numosx.com": {
-      "updates": []
+      "updates": [
+        {
+          "version": "26.12.31",
+          "update_link": "https://github.com/numosX/addons/releases/download/v26.12.31/twittile-v26.12.31.xpi"
+        }
+      ]
     },
     "twittone@numosx.com": {
-      "updates": []
+      "updates": [
+        {
+          "version": "26.12.31",
+          "update_link": "https://github.com/numosX/addons/releases/download/v26.12.31/twittone-v26.12.31.xpi"
+        }
+      ]
     }
   }
 }
