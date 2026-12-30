@@ -12,12 +12,15 @@
 ### Firefox を使用している場合
 * https://github.com/numosX/addons/releases を開く
 * release から、twitter-silencer-vYY.M.DD.xpi を選択
+* アドオンを追加する
 
 ## Chrome を使用している場合
 * https://github.com/numosX/addons/releases を開く
-* 解凍の上、source/firefox/ の中にあるフォルダ twitter-silencer を好きな場所に保存してください。
+* Source code (zip) をダウンロードし解凍する
+* source/firefox/ の中にあるフォルダ twitter-silencer を好きな場所に保存する。
     - このフォルダはインストール後も消さないようにしてください
 *  Chrome にて下記の操作を行ってください。
+*  	<img width="523" height="131" alt="image" src="https://github.com/user-attachments/assets/e9c31467-1c71-4a0f-be51-55d0a9a5f37c" />
     - アドレスバーに chrome://extensions と入力
     - デベロッパーモードをONにする
     -  「パッケージ化されていない拡張機能を読み込む」を選択
